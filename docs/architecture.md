@@ -25,8 +25,7 @@ herdr-sftp/
 ├── preview.png            # Mod thumbnail for herdr.dev/mods and README
 ├── README.md              # English entry point
 ├── README.zh-CN.md        # Simplified Chinese entry point
-├── RECIPE.md              # Herdr community mod brief (English)
-├── RECIPE.zh-CN.md        # Herdr community mod brief (Simplified Chinese)
+├── RECIPE.md              # Herdr community mod brief
 └── THIRD_PARTY_NOTICES.md # Third-party icon attribution & runtime integration notes
 ```
 

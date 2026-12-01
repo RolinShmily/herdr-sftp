@@ -34,7 +34,7 @@
 Read ~/.config/herdr-app/AGENTS.md, then add this mod: https://github.com/RolinShmily/herdr-sftp/tree/main
 ```
 
-待 `herdr.dev/mods` 社区索引收录后，也可直接使用 `herdr.dev/mods/RolinShmily/herdr-sftp`。模组规格与布局接线说明见 [RECIPE.zh-CN.md](RECIPE.zh-CN.md)（[English](RECIPE.md)）。
+待 `herdr.dev/mods` 社区索引收录后，也可直接使用 `herdr.dev/mods/RolinShmily/herdr-sftp`。模组规格与布局接线说明见 [RECIPE.md](RECIPE.md)。
 
 ### 手动安装与更新
 
@@ -75,7 +75,7 @@ herdr-app status
 
 | 文档 | 说明 |
 | :--- | :--- |
-| [RECIPE.zh-CN.md](RECIPE.zh-CN.md) / [English](RECIPE.md) | Herdr 社区模组规格书：界面、行为、接线方式与验收清单 |
+| [RECIPE.md](RECIPE.md) | Herdr 社区模组规格书：界面、行为、接线方式与验收清单 |
 | [docs/architecture.md](docs/architecture.md) | 组件架构、多角色视图模型、数据流与目录结构 |
 | [docs/design.md](docs/design.md) | 设计取舍、权限策略、OpenSSH 兼容与非目标 |
 | [docs/development.md](docs/development.md) | 本地同步调试、测试命令、CI 与扩展说明 |

@@ -75,7 +75,7 @@ The mod sends no telemetry and never modifies Herdr's shipped layouts or mods.
 
 | Document | Purpose |
 | :--- | :--- |
-| [RECIPE.md](RECIPE.md) / [中文](RECIPE.zh-CN.md) | Herdr mod brief: visual spec, behavior, wiring, and verification checklist |
+| [RECIPE.md](RECIPE.md) | Herdr mod brief: visual spec, behavior, wiring, and verification checklist |
 | [docs/architecture.md](docs/architecture.md) | Components, multi-role view model, data flow, and repository layout |
 | [docs/design.md](docs/design.md) | Design decisions, permission model, OpenSSH trade-offs, and non-goals |
 | [docs/development.md](docs/development.md) | Local sync workflow, tests, CI, and contribution guidelines |
