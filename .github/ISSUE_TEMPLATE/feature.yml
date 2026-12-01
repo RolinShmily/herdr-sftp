@@ -1,0 +1,25 @@
+name: Feature
+description: Propose an improvement for herdr-sftp
+title: "[feat] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        See [docs/design.md](https://github.com/RolinShmily/herdr-sftp/blob/main/docs/design.md) for project scope and non-goals before proposing structural changes.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem & proposal
+      description: What workflow problem are you solving, and how should it behave?
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope & platforms (optional)
+      description: Local/remote OS requirements, OpenSSH version, or layout interaction notes.
+    validations:
+      required: false

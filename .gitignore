@@ -1,0 +1,28 @@
+# Herdr auto-generated editor and type files
+gpui-kit.d.ts
+herdr.d.ts
+jsconfig.json
+
+# Agent session and temporary artifacts
+.memory/
+.pi/
+.playwright-mcp/
+*.log
+*.tmp
+*:Zone.Identifier
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+.claude/settings.local.json
+
+# Local secrets
+.env
+.env.*
+!.env.example

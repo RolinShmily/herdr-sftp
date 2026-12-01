@@ -1,0 +1,46 @@
+name: Bug
+description: Report a bug in herdr-sftp
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Never paste private SSH keys, host secrets, or tokens.
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Local OS
+      options:
+        - Windows
+        - Linux
+        - macOS
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Exact panel action, path pattern, or layout setup (redact private hostnames).
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Expected vs actual behaviour
+      description: Include `herdr-app status` output or error bar message if applicable.
+      render: shell
+    validations:
+      required: true
+
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      description: Local OS, `herdr-app --version`, `hc --version`, `ssh -V`, and remote OS/shell.
+      render: shell
+    validations:
+      required: true
