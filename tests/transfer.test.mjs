@@ -106,12 +106,26 @@ test("destructive remote helpers refuse root and non-absolute paths", async () =
   }
 });
 
-test("mod.json and SVG icon assets are valid and complete", () => {
+test("mod.json, mod.schema.json, community assets, and SVG icons are valid and complete", () => {
   const modJson = JSON.parse(readFileSync(resolve(MOD_DIR, "mod.json"), "utf8"));
+  assert.equal(modJson.$schema, "./mod.schema.json");
   assert.equal(modJson.title, "SFTP");
   assert.equal(modJson.place, "none");
   assert.ok(modJson.overlay && typeof modJson.overlay === "object");
   assert.ok(Array.isArray(modJson.palette) && modJson.palette.length >= 1);
+
+  const schema = JSON.parse(readFileSync(resolve(MOD_DIR, "mod.schema.json"), "utf8"));
+  const props = schema?.properties?.settings?.properties ?? {};
+  for (const [key, value] of Object.entries(transfer.DEFAULT_SETTINGS)) {
+    assert.ok(key in props, `mod.schema.json missing setting: ${key}`);
+    assert.deepEqual(props[key].default, value, `schema default mismatch for ${key}`);
+  }
+
+  // Verify herdr.dev/mods discovery assets exist at repo root.
+  const recipe = readFileSync(resolve(ROOT, "RECIPE.md"), "utf8");
+  assert.ok(recipe.includes("preview.png"), "RECIPE.md should reference preview.png");
+  const preview = readFileSync(resolve(ROOT, "preview.png"));
+  assert.deepEqual([...preview.subarray(0, 8)], [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
 
   const svgFiles = readdirSync(resolve(MOD_DIR, "icons")).filter((f) => f.endsWith(".svg"));
   const available = new Set(svgFiles.map((f) => f.slice(0, -4)));

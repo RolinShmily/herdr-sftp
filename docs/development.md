@@ -13,7 +13,7 @@ Linux / macOS:
 
 ```sh
 mkdir -p ~/.config/herdr-app/mods/sftp/icons
-cp mods/sftp/main.js mods/sftp/transfer.js mods/sftp/ui.js mods/sftp/mod.json ~/.config/herdr-app/mods/sftp/
+cp mods/sftp/main.js mods/sftp/transfer.js mods/sftp/ui.js mods/sftp/mod.json mods/sftp/mod.schema.json ~/.config/herdr-app/mods/sftp/
 cp mods/sftp/icons/*.svg ~/.config/herdr-app/mods/sftp/icons/
 ```
 
@@ -22,7 +22,7 @@ Windows PowerShell:
 ```powershell
 $dst = "$HOME\.config\herdr-app\mods\sftp"
 New-Item -ItemType Directory -Force -Path "$dst\icons" | Out-Null
-Copy-Item mods\sftp\*.js, mods\sftp\mod.json $dst -Force
+Copy-Item mods\sftp\*.js, mods\sftp\mod.json, mods\sftp\mod.schema.json $dst -Force
 Copy-Item mods\sftp\icons\*.svg "$dst\icons" -Force
 ```
 

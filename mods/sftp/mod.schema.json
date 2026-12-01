@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Herdr SFTP mod.json",
+  "description": "Manifest and optional user settings for the Herdr Desktop SFTP mod.",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "JSON Schema path for editors and settings tools."
+    },
+    "version": {
+      "type": "string",
+      "description": "Mod version."
+    },
+    "title": {
+      "type": "string",
+      "description": "Display name shown by Herdr."
+    },
+    "place": {
+      "enum": ["left", "right", "top", "bottom", "none"],
+      "description": "Default dock location. \"none\" lets a user layout place panel-tabs and sftp explicitly."
+    },
+    "overlay": {
+      "type": "object",
+      "description": "Invisible 1x1 toggle overlay used by mod.open:sftp."
+    },
+    "palette": {
+      "type": "array",
+      "description": "Command palette entries registered by this mod."
+    },
+    "settings": {
+      "type": "object",
+      "description": "Optional user overrides. Omitted keys use defaults from DEFAULT_SETTINGS.",
+      "additionalProperties": false,
+      "properties": {
+        "preserveMode": {
+          "title": "Preserve permissions on upload",
+          "description": "Controls scp -p during uploads. \"auto\" omits -p on Windows (so remote umask applies) and keeps -p on Linux/macOS.",
+          "enum": ["auto", true, false],
+          "default": "auto"
+        },
+        "defaultFileMode": {
+          "title": "Default new file mode",
+          "description": "Pre-filled octal permission in the New file prompt (e.g. 644 or 600). Empty follows the remote host's umask.",
+          "type": "string",
+          "pattern": "^([0-7]{3,4})?$",
+          "default": ""
+        },
+        "defaultDirMode": {
+          "title": "Default new folder mode",
+          "description": "Pre-filled octal permission in the New folder prompt (e.g. 755 or 700). Empty follows the remote host's umask.",
+          "type": "string",
+          "pattern": "^([0-7]{3,4})?$",
+          "default": ""
+        }
+      }
+    }
+  }
+}

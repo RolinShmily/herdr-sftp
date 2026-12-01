@@ -14,16 +14,19 @@ herdr-sftp/
 │   ├── icons/             # 22 minimal stroke SVG icons
 │   ├── main.js            # Multi-role GPUI view & state controller
 │   ├── mod.json           # Mod manifest, toggle overlay, command palette entry
+│   ├── mod.schema.json    # JSON Schema for mod.json settings (editors & Better Config)
 │   ├── transfer.js        # hc machine discovery, remote shell ops, OpenSSH scp transfers
 │   └── ui.js              # Herdr-native UI primitives & optional Better Icons bridge
 ├── tests/
-│   └── transfer.test.mjs  # Pure helper, safety guard, manifest & icon tests
+│   └── transfer.test.mjs  # Pure helper, safety guard, schema, community asset & icon tests
 ├── AGENTS.md              # Repository maintenance hooks
 ├── CONTRIBUTING.md        # Contribution workflow & checklist
 ├── LICENSE                # MIT License
+├── preview.png            # Mod thumbnail for herdr.dev/mods and README
 ├── README.md              # English entry point
 ├── README.zh-CN.md        # Simplified Chinese entry point
-├── RECIPE.md              # Agent-applicable install & layout wiring recipe
+├── RECIPE.md              # Herdr community mod brief (English)
+├── RECIPE.zh-CN.md        # Herdr community mod brief (Simplified Chinese)
 └── THIRD_PARTY_NOTICES.md # Third-party icon attribution & runtime integration notes
 ```
 
